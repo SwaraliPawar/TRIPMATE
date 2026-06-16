@@ -1,0 +1,46 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Udaipur City Palace by Lake Pichola">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ed8ff"/>
+      <stop offset="100%" stop-color="#f7fbff"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#57b7e8"/>
+      <stop offset="100%" stop-color="#1d7db3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <rect y="470" width="1200" height="330" fill="url(#water)"/>
+
+  <circle cx="930" cy="125" r="42" fill="#ffe28a" opacity="0.9"/>
+  <path d="M120 470 Q 350 380 560 450 T 1120 430 L1120 500 L120 500 Z" fill="#cdd6df"/>
+
+  <g fill="#f6f0e4" stroke="#cbbda2" stroke-width="3">
+    <rect x="360" y="260" width="430" height="220" rx="6"/>
+    <rect x="330" y="300" width="65" height="180"/>
+    <rect x="785" y="300" width="65" height="180"/>
+    <rect x="470" y="225" width="90" height="70"/>
+    <rect x="585" y="210" width="95" height="85"/>
+    <rect x="700" y="230" width="70" height="65"/>
+  </g>
+
+  <g fill="#7a5c3f">
+    <rect x="390" y="340" width="28" height="58"/>
+    <rect x="438" y="340" width="28" height="58"/>
+    <rect x="486" y="340" width="28" height="58"/>
+    <rect x="534" y="340" width="28" height="58"/>
+    <rect x="582" y="340" width="28" height="58"/>
+    <rect x="630" y="340" width="28" height="58"/>
+    <rect x="678" y="340" width="28" height="58"/>
+    <rect x="726" y="340" width="28" height="58"/>
+  </g>
+
+  <g fill="#ffffff" opacity="0.38">
+    <ellipse cx="520" cy="590" rx="230" ry="24"/>
+    <ellipse cx="620" cy="635" rx="270" ry="26"/>
+  </g>
+
+  <text x="60" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#154f75">Udaipur</text>
+  <text x="62" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#2a6d97">City Palace & Lake Pichola</text>
+</svg>

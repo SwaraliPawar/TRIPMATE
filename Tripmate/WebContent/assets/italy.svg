@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Italy">
+  <rect width="1200" height="800" fill="#e8f5ff"/>
+  <rect y="520" width="1200" height="280" fill="#4fb3d8"/>
+  <g fill="#d8c6a0" stroke="#b1976a" stroke-width="3">
+    <rect x="300" y="260" width="600" height="280" rx="12"/>
+    <rect x="360" y="200" width="120" height="90"/>
+    <rect x="510" y="180" width="170" height="110"/>
+    <rect x="710" y="205" width="130" height="85"/>
+  </g>
+  <g fill="#7f5f3f">
+    <rect x="340" y="360" width="35" height="75"/>
+    <rect x="400" y="360" width="35" height="75"/>
+    <rect x="460" y="360" width="35" height="75"/>
+    <rect x="520" y="360" width="35" height="75"/>
+    <rect x="580" y="360" width="35" height="75"/>
+    <rect x="640" y="360" width="35" height="75"/>
+    <rect x="700" y="360" width="35" height="75"/>
+    <rect x="760" y="360" width="35" height="75"/>
+    <rect x="820" y="360" width="35" height="75"/>
+  </g>
+  <circle cx="990" cy="120" r="40" fill="#ffd37f"/>
+  <text x="56" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#0e5f3a">Italy</text>
+  <text x="58" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#2d7a57">Art, coastlines, and timeless streets</text>
+</svg>

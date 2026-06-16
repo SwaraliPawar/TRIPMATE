@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Rajasthan">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd67a"/>
+      <stop offset="100%" stop-color="#fff2d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <rect y="500" width="1200" height="300" fill="#e7b66a"/>
+  <circle cx="980" cy="120" r="54" fill="#ffb347"/>
+  <g fill="#e9d4af" stroke="#bc8f58" stroke-width="3">
+    <rect x="230" y="270" width="740" height="250" rx="10"/>
+    <rect x="190" y="330" width="50" height="190"/>
+    <rect x="960" y="330" width="50" height="190"/>
+    <rect x="300" y="220" width="90" height="80"/>
+    <rect x="430" y="200" width="95" height="100"/>
+    <rect x="560" y="220" width="95" height="80"/>
+    <rect x="690" y="200" width="95" height="100"/>
+    <rect x="820" y="220" width="90" height="80"/>
+  </g>
+  <path d="M270 520 Q 600 450 930 520" fill="none" stroke="#b07a3f" stroke-width="8"/>
+  <text x="56" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#8a4f18">Rajasthan</text>
+  <text x="58" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#9a6a3b">Palaces, heritage, and desert charm</text>
+</svg>
